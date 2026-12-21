@@ -1,0 +1,87 @@
+# ============================================================
+#  .gitignore — Formatador de Pendrives
+#  Tudo aqui é gerado automaticamente e não deve ir para o Git.
+# ============================================================
+
+# ---------- Python: bytecode e caches ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# ---------- Ambientes virtuais ----------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---------- Build e distribuição ----------
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+*.whl
+MANIFEST
+
+# ---------- Testes e cobertura ----------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.cover
+nosetests.xml
+
+# ---------- Jupyter / notebooks ----------
+.ipynb_checkpoints/
+
+# ---------- Editores e IDEs ----------
+# O launch.json do projeto é versionado de propósito; só os ajustes locais ficam de fora.
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/launch.json
+
+# ---------- Sistemas operacionais ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ---------- Segredos e configuração local ----------
+.env
+.env.*
+*.local
+
+# ---------- Logs e temporários do programa ----------
+*.log
+*.tmp
+*.bak
+demo-final.txt
+test-out.txt
